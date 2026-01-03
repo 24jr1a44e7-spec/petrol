@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "fuel-gauge-empty",
+      "description": "An empty fuel gauge on a motorcycle dashboard.",
+      "imageUrl": "https://images.unsplash.com/photo-1611749573608-6d063eb97688?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmdWVsJTIwZ2F1Z2UlMjBlbXB0eXxlbnwwfHx8fDE3Njc0MjQ1OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fuel gauge empty"
+    },
+    {
+      "id": "fuel-gauge-full",
+      "description": "A full fuel gauge on a motorcycle dashboard.",
+      "imageUrl": "https://images.unsplash.com/photo-1558881921-83b0f509384a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmdWVsJTIwZ2F1Z2UlMjBmdWxsfGVufDB8fHx8MTc2NzQyNDU5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fuel gauge full"
+    }
+  ]
 }

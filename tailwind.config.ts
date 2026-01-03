@@ -45,6 +45,12 @@ export default {
           DEFAULT: 'hsl(var(--destructive))',
           foreground: 'hsl(var(--destructive-foreground))',
         },
+        status: {
+          accurate: 'hsl(var(--status-accurate))',
+          'accurate-foreground': 'hsl(var(--status-accurate-foreground))',
+          mismatch: 'hsl(var(--status-mismatch))',
+          'mismatch-foreground': 'hsl(var(--status-mismatch-foreground))',
+        },
         border: 'hsl(var(--border))',
         input: 'hsl(var(--input))',
         ring: 'hsl(var(--ring))',
